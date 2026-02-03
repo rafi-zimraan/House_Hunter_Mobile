@@ -1,6 +1,6 @@
 import React from 'react';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
-import { Details, Home, Splash } from '../Screens';
+import { Details, Home, LibDemo, Splash } from '../Screens';
 
 const Stack = createNativeStackNavigator();
 
@@ -14,8 +14,9 @@ export default function Navigator() {
       }}
       initialRouteName="Splash"
     >
-      <Stack.Screen name="Home" component={Home} />
+      <Stack.Screen name="LibDemo" component={LibDemo} />
       <Stack.Screen name="Splash" component={Splash} />
+      <Stack.Screen name="Home" component={Home} />
       <Stack.Screen name="Detail" component={Details} />
     </Stack.Navigator>
   );

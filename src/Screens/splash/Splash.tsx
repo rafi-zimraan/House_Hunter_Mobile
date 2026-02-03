@@ -54,14 +54,14 @@ const styles = StyleSheet.create({
     marginBottom: 24,
   },
   title: {
-    fontSize: 28,
+    fontSize: DIMENS.px28,
     fontWeight: '700',
     color: COLORS.TEXT_PRIMARY,
     marginHorizontal: 24,
     lineHeight: 36,
   },
   subtitle: {
-    fontSize: 14,
+    fontSize: DIMENS.px14,
     color: COLORS.TEXT_SECONDARY,
     marginTop: 12,
     marginHorizontal: 24,
@@ -79,7 +79,7 @@ const styles = StyleSheet.create({
   buttonText: {
     color: COLORS.WHITE,
     fontWeight: '700',
-    fontSize: DIMENS.l,
+    fontSize: DIMENS.px16,
   },
   image: {
     width: '100%',
